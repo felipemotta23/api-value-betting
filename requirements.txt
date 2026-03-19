@@ -1,0 +1,11 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+requests==2.32.3
+# NBA
+nba_api==1.4.1
+# NFL
+nfl_data_py==0.3.1
+# MLB
+MLB-StatsAPI==1.7.2
+# Dados / utilitários
+pandas==2.2.2
